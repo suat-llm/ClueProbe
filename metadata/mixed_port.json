@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "common.py": "c8efd0fcbc3aacc12bc3502300d06de9f55f54e1ab5f591ea249ac8e573bc58a",
+    "train_worker.py": "d5834946534c7e4ed48d556f82db59396653967fb8313ac75243daebbc73207f",
+    "eval_worker.py": "6e0da9a4fa42b84cd6b7a39d08e8f319c7cc1c0e5a2a39ae5d731040059c5ec9",
+    "tail_trainer.py": "e7301c34131900cc448ace41b6754d891d1e23855faa560a5e60d63795a53d82",
+    "supervised_tail_loss_candidate.py": "012ea61eb9d5e5a5d7b6b56976189b613993a44e5c71166e980324b8e5f894ac"
+  },
+  "changes": [
+    "explicit single-host deployment instead of private two-server SSH bridge",
+    "only user-assigned GPUs; no automatic cross-user queue",
+    "new code/input/path freeze receipt per job",
+    "checkpoint137 resume only via explicit flag; fresh training is default",
+    "original two-device placement, numerical checks and train/evaluation math retained"
+  ],
+  "gpu_validation": "not executed during integration",
+  "original_config_sha256": "1b0c80e287100ed88dc7e5a0ff23394cc0d3dde6ed93bea9342ad4241acb2483",
+  "config_description_correction": "Two-GPU final execution source supersedes the stale one-GPU description; numeric training hyperparameters unchanged"
+}

@@ -3,6 +3,8 @@ import argparse,subprocess,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 ENTRIES={
+ 'j-supplemental':'training/supplemental/launch.py',
+ 'mixed-p0p1':'training/mixed/launch.py',
  'train-teacher608':'training/train_teacher608.py',
  'llava-repaired':'runners/llava_repaired/run_llava.py',
  'thinking-induce':'runners/thinking/run_thinking.py',

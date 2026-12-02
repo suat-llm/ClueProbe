@@ -1,0 +1,49 @@
+{
+  "j1-train": {
+    "supervised_tail_loss_candidate.py": "12b4a2dcac4ba14af26e44275a084ea757a1eb77e34137e62b6b7d13866373e4",
+    "j1_train.py": "0f7148d6205288da9b8c222c7dae7fe8a78bf1fa3f61eb2adfb24743e4cf06bb",
+    "controller.py": "a76a3c4d0f6e4c059983110dc8edbfe08c3f6fa554ec1894a65ccfe8bfd0e4a6",
+    "tail_trainer.py": "e7301c34131900cc448ace41b6754d891d1e23855faa560a5e60d63795a53d82",
+    "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870",
+    "prepare_weights.py": "7fbaa1de5e680f0b93127e13b1f51b88f1219ef3b9a340234bc9c178721c8ba6",
+    "data/binary_train.jsonl": "622db4fe69672a6445ca6e646ea25434c42f04bf4c189118c3d38c04d5ce7fca",
+    "data/binary_dev.jsonl": "e13ec5ba7bdcab18e089bdc99582472f404741ba6bb4058a6cc8a78de641ade4",
+    "data/ternary_train.jsonl": "a60591b5160f2cd8bacc6218a8ac3e623d798fedb635dd315901aa4c9b92e16b",
+    "data/ternary_dev.jsonl": "db45880a27e0d6380602ee6e677b671a7e3bdec1034283eb47405dbdac4c9b16",
+    "training_media.json": "b7f6dcc7af6a3549546602e52532173fab823f4bba4ece91c8bc73204b55bf69",
+    "weights_ready.json": "a2074ac009add8fcda27231e06d1b398a931d4fc808f377329cdc44af506caae"
+  },
+  "j1-base": {
+    "config.json": "ad8e6cfaf536f348854d06107aa3aba596ebbabc555bac9a6df6adff606e6cd3",
+    "main_media.json": "d5dc3b299b534fef66dd2a269c4807f5db991c1a98a123d5cfd0e527f6d2db03",
+    "main_inputs.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+    "eval_supp.py": "c1cd76737f7146fce076dc56fd1674b2ce468e4cae14b1ed164367ad42135c59",
+    "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870"
+  },
+  "j1-binary": {
+    "config.json": "7d7867799ee19356cd97e768ec43461f5830f287b76dc7c057813f9e104b9bf5",
+    "main_media.json": "d5dc3b299b534fef66dd2a269c4807f5db991c1a98a123d5cfd0e527f6d2db03",
+    "main_inputs.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+    "eval_supp.py": "20daf94e29816b5ff0369abdd55a63d7e3ab2aeeed059ea6ca495fcda7ddef3f",
+    "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870"
+  },
+  "j1-ternary": {
+    "config.json": "e79fe1be7a331f5d2a45d8d29b819716469daf0b664b0a5eb92c700b106095a5",
+    "main_media.json": "d5dc3b299b534fef66dd2a269c4807f5db991c1a98a123d5cfd0e527f6d2db03",
+    "main_inputs.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+    "eval_supp.py": "20daf94e29816b5ff0369abdd55a63d7e3ab2aeeed059ea6ca495fcda7ddef3f",
+    "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870"
+  },
+  "j5": {
+    "config.json": "19ad3ae6353993a5203671ad899accc220341ec4f87eb7d2a6637072bcd314e0",
+    "main_inputs.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+    "main_media.json": "d5dc3b299b534fef66dd2a269c4807f5db991c1a98a123d5cfd0e527f6d2db03",
+    "eval_supp.py": "7447257b2a6369e93686b3b07b7f920443d91a9b26e660c66588a0642f3048f1"
+  },
+  "j6": {
+    "config.json": "17144f8d7ba0ba4625eff0420c000aa2251184ee0555dd3ff0c74a28d24f79ae",
+    "main_media.json": "d5dc3b299b534fef66dd2a269c4807f5db991c1a98a123d5cfd0e527f6d2db03",
+    "main_inputs.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+    "eval_supp.py": "03cb630484709d046cd418b83edea202a4b3a343a63311242c64bc3b42ff9973"
+  }
+}

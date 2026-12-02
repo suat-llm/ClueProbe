@@ -1,0 +1,47 @@
+{
+  "profiles": [
+    "j1-train",
+    "j1-base",
+    "j1-binary",
+    "j1-ternary",
+    "j5",
+    "j6"
+  ],
+  "original_code_hashes": {
+    "j1-train": {
+      "controller.py": "a76a3c4d0f6e4c059983110dc8edbfe08c3f6fa554ec1894a65ccfe8bfd0e4a6",
+      "j1_train.py": "0f7148d6205288da9b8c222c7dae7fe8a78bf1fa3f61eb2adfb24743e4cf06bb",
+      "supervised_tail_loss_candidate.py": "12b4a2dcac4ba14af26e44275a084ea757a1eb77e34137e62b6b7d13866373e4",
+      "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870",
+      "prepare_weights.py": "7fbaa1de5e680f0b93127e13b1f51b88f1219ef3b9a340234bc9c178721c8ba6",
+      "tail_trainer.py": "e7301c34131900cc448ace41b6754d891d1e23855faa560a5e60d63795a53d82"
+    },
+    "j1-base": {
+      "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870",
+      "eval_supp.py": "c1cd76737f7146fce076dc56fd1674b2ce468e4cae14b1ed164367ad42135c59"
+    },
+    "j1-binary": {
+      "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870",
+      "eval_supp.py": "20daf94e29816b5ff0369abdd55a63d7e3ab2aeeed059ea6ca495fcda7ddef3f"
+    },
+    "j1-ternary": {
+      "j1_common.py": "38bbb2a7e81acabec904786b54595cc5acfd846a8e0b25742f39d61b773e8870",
+      "eval_supp.py": "20daf94e29816b5ff0369abdd55a63d7e3ab2aeeed059ea6ca495fcda7ddef3f"
+    },
+    "j5": {
+      "eval_supp.py": "7447257b2a6369e93686b3b07b7f920443d91a9b26e660c66588a0642f3048f1"
+    },
+    "j6": {
+      "eval_supp.py": "03cb630484709d046cd418b83edea202a4b3a343a63311242c64bc3b42ff9973"
+    }
+  },
+  "changes": [
+    "explicit root/model/media/adapter/assigned GPU paths",
+    "original freeze/input hashes checked against archived profile receipts",
+    "three-row human smoke review gate retained for MAIN evaluations",
+    "J1 2FPS processing remains separate from native 8B processing"
+  ],
+  "j5_training_driver_identical_to_teacher608": true,
+  "j5_training_seed": 20261103,
+  "gpu_execution_during_packaging": false
+}

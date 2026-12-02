@@ -1,0 +1,26 @@
+[
+  {
+    "target": "data_tools/star/download_star.py",
+    "original_sha256": "40c04215f6713a46549732bdc1b25de2192a008bf7d5ee5f67e47e2291f35ae3",
+    "changes": [
+      "explicit external run root",
+      "sampling/translation/cropping protocol retained"
+    ]
+  },
+  {
+    "target": "data_tools/star/prepare_star.py",
+    "original_sha256": "784306202a43f35e68120ed4d0a48dfe2ed5c911fb9a3f00f4a04c4cc13c9f18",
+    "changes": [
+      "explicit external run root",
+      "sampling/translation/cropping protocol retained"
+    ]
+  },
+  {
+    "target": "data_tools/star/cut_clips.py",
+    "original_sha256": "bef552a437e02bcd60e6c49f302e12145510139e77c68057818f94b8ba240098",
+    "changes": [
+      "explicit external run root",
+      "sampling/translation/cropping protocol retained"
+    ]
+  }
+]

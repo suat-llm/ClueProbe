@@ -1,0 +1,17 @@
+{
+  "data/binary_dev.jsonl": "be50ff18fc84075cac69081e90b2fd7c697bd050773f85cf11cb44f79c201674",
+  "data/binary_train.jsonl": "caa976fd46f2112b3552f48a28ae590e63ee9c47573c1a978014c63b3c51d481",
+  "data/induce_inputs.jsonl": "7b86d4f3d1bbfb9c530fb86252fe1121614b24274d29505d5d959395f767a95e",
+  "data/induce_media.json": "0ec50ce2b3bd64751a514642165fbe62eb7f1b2308fe4add5bee528cdb6e8092",
+  "data/induce_routing.jsonl": "9ef044148ab44e53436f6dd730c77bb61f85375e4f4acd3f0926e8bdf04aa147",
+  "data/main_inputs.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+  "data/mme_answer_key.jsonl": "8a536b8b98adce677df5f57dc9e70d0fda52b658ac0bf4ed78f0fc337fea3723",
+  "data/mme_inputs.jsonl": "b8701364e2a3665a7696cef8655eb01df863f009114e344dee126af13fc51618",
+  "data/mme_official_parser.py.txt": "5ab5d0304b61f6285d75553cdb46377f2f29cba84963bd7879cc2efa435d46c3",
+  "data/model_hashes.json": "89f71a2414bb6db136b320417d4cbf6e943a455fb706a52d537918212e191834",
+  "data/old_cpu_lengths.json": "b1f0a40cc0c752474bdbbb2683ea4702fd025d8b79aef3bb6dc5bfddd3a969d8",
+  "data/old_induce_acceptance.json": "4048df32d2a871ae0921a6c05f52ab95bf8bcfa3912ed12373c6dcb0357f5e11",
+  "data/ternary_dev.jsonl": "172ebc3e080785c24e62c08bdb79780f95e1923ffbf54f6af47896431a3cde6d",
+  "data/ternary_train.jsonl": "70c49722930ba73463143026214f87eba80095e2083fac9a001edce049e7e7d6",
+  "data/train_media.json": "770739a7e51284ec8387941dc183a2d00a9dd090a0456fa00d264541241dcc4f"
+}

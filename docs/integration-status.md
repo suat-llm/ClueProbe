@@ -10,7 +10,9 @@
 | Thinking LADDER/INDUCE | Portable canonical wrapper, byte-identical original core and technical smoke acceptance CLI | Offline tests pass; exact environment/checkpoint and real GPU validation still required |
 | InternVL/InternVideo supplemental | Portable CLI paths and strict EOS checks integrated | Fresh-run only; GPU/runtime validation pending; see supplemental.md |
 | Repaired LLaVA | Extracted verified loader, restore421/all-tensor/equivalence checks, explicit paths and upstream source hashes | Fresh runs only; external exact LLaVA source and repaired Transformers runtime; GPU validation pending |
-| STAR preparation, mixed/J1/J5/J6 training | Source located, kept internally | Private paths, campaign side effects and runtime receipts need a portable deployment path |
+| STAR preparation | Explicit run/video roots; source SHA and manual-review boundary preserved | Eight output files match original preparation byte-for-byte; cropping not rerun |
+| Mixed P0/P1 training/evaluation | Portable single-host launcher and original workers; canonical data/model checks; assigned GPUs only | Full original data/runtime needed; no GPU rerun; historical checkpoint137 recovery is explicit |
+| J1 / J5 / J6 | Portable frozen-profile J1 training and evaluations; J5 reuses byte-identical teacher608 driver with its own seed config | Archived frozen configs/data and confirmed adapters needed; MAIN human smoke gate retained; no GPU rerun |
 | Scientific statistics | Y2/Y3 portable reproduction validated against real final delivery and original script; owner index maps other final tables | Remaining table generators require source collection/porting; workbook renderer dependency not bundled |
 
 This is an integration branch in progress, not a complete scientific reproduction release. Missing deployment modules are not replaced by legacy generic runners. Original source and collected results stay outside the repository. Results remain To be released.

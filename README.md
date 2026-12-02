@@ -26,6 +26,8 @@ python scripts/get_answers.py --runner intern-supplemental --help
 python scripts/get_answers.py --runner thinking-induce --help
 python scripts/get_answers.py --runner llava-repaired --help
 python scripts/get_answers.py --runner train-teacher608 --help
+python scripts/get_answers.py --runner mixed-p0p1 --help
+python scripts/get_answers.py --runner j-supplemental --help
 python scripts/eval.py --help
 python scripts/calculate.py --help
 ```
@@ -42,7 +44,8 @@ The public closed-model adapter defaults to offline validation and uses official
 - Thinking LADDER/INDUCE: [canonical native-core workflow](docs/thinking.md), including checkpoint/source identity and smoke gate.
 - Repaired LLaVA: [exact upstream source and repaired loader](docs/llava-repaired.md); do not use the obsolete runtime.
 - Judge: `evaluation/judge.py` and the exact frozen `v11_prompts.json`. Stages: behavior, content, induction. Dry-run is default; `--execute` invokes the configured provider. Calibration source selection is not automatically accepted as human gold.
-- Trained-model evaluation: `training/evaluate.py`; supply the original base model or trained adapter and input manifest. [Teacher608 training](docs/training.md) now has an explicit run/evidence/config/GPU interface and retains its numerical gates. Mixed/J1/J5/J6 deployment remains in progress.
+- Trained-model evaluation: `training/evaluate.py`; supply the original base model or trained adapter and input manifest. [Teacher608 training](docs/training.md) now has an explicit run/evidence/config/GPU interface and retains its numerical gates. See [mixed training/evaluation](docs/mixed-training.md) and [J1/J5/J6 conditions](docs/j-supplemental.md) for their portable launchers, frozen input requirements and remaining GPU-validation boundaries.
+- STAR: [data preparation and exact clip extraction](docs/star.md), preserving actor exclusion, fixed sampling and manual review requirements.
 - Structural audits: `tools/validate_manifest.py`, `tools/audit_results.py`, `tools/join_references.py`. They do not measure semantic accuracy. `scripts/calculate.py --workflow coverage` audits coverage; `--workflow y2y3` reproduces the final supplemental statistics from its frozen scored package. See [statistics reproduction](docs/statistics.md).
 
 ## Dataset download and placement
