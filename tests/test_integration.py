@@ -5,7 +5,7 @@ class IntegrationTests(unittest.TestCase):
  def test_selected_sources_match_original_receipts(self):
   for row in json.loads((ROOT/'metadata/source_hashes.json').read_text()):
    with self.subTest(path=row['target']):
-    self.assertEqual(hashlib.sha256((ROOT/row['target']).read_bytes()).hexdigest(),row['original_sha256'])
+    self.assertEqual(hashlib.sha256((ROOT/row['target']).read_bytes()).hexdigest(),row.get('published_sha256',row['original_sha256']))
  def test_prompt_protocols_identical(self):
   def constants(path):
    for n in ast.parse(path.read_text()).body:

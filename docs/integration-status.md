@@ -1,4 +1,4 @@
-# Integration status — 2026-11-26
+# Integration status — 2026-12-02
 
 | Component | Integrated | Remaining boundary |
 |---|---|---|
@@ -6,10 +6,10 @@
 | Qwen2B, Qwen8B, VideoLLaMA3 LADDER/INDUCE | Actual selected adapters | External manifests, identity receipts and pinned runtime |
 | Official closed API | Portable offline-default adaptation | Official model IDs/account access and paid smoke not verified; not historically equivalent relay source |
 | Three-stage judge | Frozen core, prompts, calibration/production utilities | Project 47 single-annotator reference traced; annotator identity/process not independently verified; induction human calibration not established |
-| Training evaluation / tail loss | Actual teacher608 evaluation and loss modules | End-to-end training deployment and input/equivalence receipt packaging |
-| Thinking LADDER/INDUCE | Source located, kept internally | Coupled 7784-row receipt and exact original-core hash contract need deployment integration |
+| Teacher608 training / evaluation | Actual training driver parameterized; numerical/AMP/roundtrip gates retained; explicit assigned GPU | Frozen input/evidence bundle required; full GPU training not rerun |
+| Thinking LADDER/INDUCE | Portable canonical wrapper, byte-identical original core and technical smoke acceptance CLI | Offline tests pass; exact environment/checkpoint and real GPU validation still required |
 | InternVL/InternVideo supplemental | Portable CLI paths and strict EOS checks integrated | Fresh-run only; GPU/runtime validation pending; see supplemental.md |
-| Repaired LLaVA | Final source located, kept internally | Pinned vendor dependencies and writable runtime/config preparation need integration |
+| Repaired LLaVA | Extracted verified loader, restore421/all-tensor/equivalence checks, explicit paths and upstream source hashes | Fresh runs only; external exact LLaVA source and repaired Transformers runtime; GPU validation pending |
 | STAR preparation, mixed/J1/J5/J6 training | Source located, kept internally | Private paths, campaign side effects and runtime receipts need a portable deployment path |
 | Scientific statistics | Y2/Y3 portable reproduction validated against real final delivery and original script; owner index maps other final tables | Remaining table generators require source collection/porting; workbook renderer dependency not bundled |
 

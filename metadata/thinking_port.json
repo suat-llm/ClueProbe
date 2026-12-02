@@ -1,0 +1,12 @@
+{
+  "source": "verified 8350 run_thinking.py",
+  "original_sha256": "1130596277b501a7f968239e7a316f304fa45059ae223113cc0fd770728d3940",
+  "changes": [
+    "separate immutable code directory from writable run directory",
+    "explicit checkpoint and assigned GPU CLI",
+    "validate canonical routing and checkpoint before GPU loading",
+    "record actual model identity instead of private deployment receipt"
+  ],
+  "generation_protocol": "unchanged native core: BF16 SDPA greedy2048 seed20261104",
+  "runtime_validation": "offline only during packaging"
+}

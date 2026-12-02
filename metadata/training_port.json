@@ -1,0 +1,13 @@
+{
+  "source": "actual teacher608 tail_v2_1/train_lora.py",
+  "original_sha256": "9bcf610637fc80cab09fffd244587a94218558b3fa5a9ba158a50718d744a14d",
+  "helper_source": "verified supplementary cross-server CPU audit",
+  "helper_sha256": "d45cdfe9e166c1b9f02d9e49b0bf29c22e2957b208ffd19d924fd2d27afc32e9",
+  "changes": [
+    "explicit run root, evidence root, config and assigned GPU",
+    "missing evidence check before GPU acquisition",
+    "code helpers resolved from repository, run artifacts remain external",
+    "allocator, tail loss, AMP/gradient/adapter roundtrip gates and optimizer math retained"
+  ],
+  "no_gpu_training_executed_during_integration": true
+}

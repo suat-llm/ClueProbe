@@ -23,6 +23,9 @@ python scripts/get_answers.py --runner videollama3 --help
 python scripts/get_answers.py --runner closed-official --help
 python scripts/get_answers.py --runner trained-evaluation --help
 python scripts/get_answers.py --runner intern-supplemental --help
+python scripts/get_answers.py --runner thinking-induce --help
+python scripts/get_answers.py --runner llava-repaired --help
+python scripts/get_answers.py --runner train-teacher608 --help
 python scripts/eval.py --help
 python scripts/calculate.py --help
 ```
@@ -36,8 +39,10 @@ The public closed-model adapter defaults to offline validation and uses official
 - MAIN/TEXT: `runners/main_text/run_qwen.py` is the verified 8350 Thinking-era core, with explicit model revision and data paths. It is not the later 8351 four-card-only 32B modification. See [integration status](docs/integration-status.md).
 - LADDER/INDUCE: model-specific adapters in `runners/ladder_induce/`. Qwen2B uses its recorded 2 FPS path; Qwen8B uses native processor settings; VideoLLaMA3 verifies its original MAIN processing core. Read [runtime assets](docs/runtime-assets.md) before launching.
 - Supplemental InternVL/InternVideo: [portable run options](docs/supplemental.md), preserving frame counts and generation limits; GPU validation pending.
+- Thinking LADDER/INDUCE: [canonical native-core workflow](docs/thinking.md), including checkpoint/source identity and smoke gate.
+- Repaired LLaVA: [exact upstream source and repaired loader](docs/llava-repaired.md); do not use the obsolete runtime.
 - Judge: `evaluation/judge.py` and the exact frozen `v11_prompts.json`. Stages: behavior, content, induction. Dry-run is default; `--execute` invokes the configured provider. Calibration source selection is not automatically accepted as human gold.
-- Trained-model evaluation: `training/evaluate.py`; supply the original base model or trained adapter and input manifest. The assistant-tail loss modules preserve the actual training objective; complete training deployment is still being integrated.
+- Trained-model evaluation: `training/evaluate.py`; supply the original base model or trained adapter and input manifest. [Teacher608 training](docs/training.md) now has an explicit run/evidence/config/GPU interface and retains its numerical gates. Mixed/J1/J5/J6 deployment remains in progress.
 - Structural audits: `tools/validate_manifest.py`, `tools/audit_results.py`, `tools/join_references.py`. They do not measure semantic accuracy. `scripts/calculate.py --workflow coverage` audits coverage; `--workflow y2y3` reproduces the final supplemental statistics from its frozen scored package. See [statistics reproduction](docs/statistics.md).
 
 ## Dataset download and placement

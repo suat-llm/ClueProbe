@@ -177,7 +177,8 @@
     "target": "environments/requirements-llava.txt",
     "source_group": "video-ooc",
     "original_sha256": "341e6363cdd3828c7e2ea5daad7b563a369b6543983a3badc6ad8c11893038c0",
-    "modification": "none"
+    "modification": "Correct obsolete pre-repair runtime to pinned repaired runtime; original_sha256 retained for provenance",
+    "published_sha256": "211193b444a06f1a2cb32fe4ed8174cff37724441ed3372c87519e1476805fcd"
   },
   {
     "target": "environments/requirements-relay.txt",
@@ -201,6 +202,24 @@
     "target": "runners/supplemental/video_frames.py",
     "source_group": "verified Y2/Y3 handoff",
     "original_sha256": "882b8d234c79b803591214a9f9fc61d25b40786a122bb922f17506d533b6680f",
+    "modification": "none"
+  },
+  {
+    "target": "runners/thinking/original_main_core.py",
+    "source_group": "verified 8350 Thinking archive",
+    "original_sha256": "92c5aff760e1a2661e6ed986d7eb88e45d7096e4594d4ff7df27dac11d925d45",
+    "modification": "none"
+  },
+  {
+    "target": "runners/thinking/run_qwen2b.py",
+    "source_group": "verified 8350 Thinking archive",
+    "original_sha256": "d91469c00254ba6e5cb101bc02bb1f1d9cf0e3b5d94c30eaf78c858ece115748",
+    "modification": "none"
+  },
+  {
+    "target": "runners/llava_repaired/runner_core.py",
+    "source_group": "verified repaired LLaVA runtime",
+    "original_sha256": "63dfbe664e6f37eeb2cf5eef1918b637a8e39a459198593e5eee44a62b6e3588",
     "modification": "none"
   }
 ]

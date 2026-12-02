@@ -1,0 +1,14 @@
+{
+  "source": "verified full_driver.py and llava_probe.py",
+  "original_driver_sha256": "68f295dc83c138d69b83ec3510bfdaafc92f883866d9578de366e20e92d46585",
+  "original_probe_sha256": "19bd6adc08f25f57a163eda330d95de6c146a51ccfd2c096b0eb7e09ec51036b",
+  "changes": [
+    "extract successful loader prefix and vision restoration function",
+    "explicit root/checkpoint/upstream repository/GPU",
+    "validate arbitrary explicit LADDER/INDUCE manifest instead of remaining6786 repair campaign",
+    "256 token cap; fresh outputs only",
+    "full-loaded-tensor checkpoint audit and last-logit equivalence retained"
+  ],
+  "upstream_transformers_commit": "1c39974a4c4036fd641bc1191cc32799f85715a4",
+  "packaging_validation": "no GPU run yet"
+}
