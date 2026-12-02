@@ -72,3 +72,7 @@ python scripts/calculate.py --workflow y4-coverage \
 This reproduces only the read-only coverage portion of the actual final verifier. It checks acceptance-bound pending/scored hashes, unique ordered source pairing, unchanged answers/routing/protocol/stage keys, valid stage-result schemas, excluded retry IDs/counts, and equality with the published condition CSV. It does not import the campaign's live judge, wait for a process, call an API, publish to a shared directory, or open a private SQLite billing ledger. A coverage match is not an independent financial/cache audit or verification of semantic correctness.
 
 All actual data and computed outputs remain outside the public repository. Input download locations are To be released. Remaining MAIN/TEXT, closed-model and training table generators still need integration; the offline entries above are not a replacement for them.
+
+## Remaining source acquisition
+
+See [source-only collection instructions](missing-statistics-sources.md) for the remaining original generators. The helper never executes collected code. Actual integration waits for those sources and their local dependencies.
