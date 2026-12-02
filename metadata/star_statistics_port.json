@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "j2ds_results_n20.py": "cc21a57f7842b40ddfccfd353940475e76e44a9ac6a4c83d0567142b7447bb73",
+    "j2repair_n20_report.py": "1401eaa0a83dc10b6ca251f921473732641699d36bb9453ff502a621ab1a0ab4"
+  },
+  "method": "extract the original behavior/content grouping and explicit versioned-single-row replacement logic; no SSH, judge or workbook side effects",
+  "port": "statistics/reproduce_star.py",
+  "prior_token_arrays_or_ledger_rechecked": false
+}

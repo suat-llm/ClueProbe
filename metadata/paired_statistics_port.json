@@ -1,0 +1,20 @@
+{
+  "source": "final make_paired_analysis_nov19.py",
+  "original_sha256": "c69056b784a22e669fdc8b040c2beb96f10b5e9451c2b39ed5f0eaef8fb89988",
+  "changes": [
+    "explicit final input/paired CSV and output directory",
+    "remove hardcoded observed outcome assertions; compare final owner summary instead",
+    "preserve metric/vector/rates/video-cluster bootstrap functions",
+    "CSV reconstruction validates duplicate baseline consistency and complete paired keys",
+    "use exact-count einsum accumulation instead of platform-specific BLAS matmul; same sampled video weights",
+    "preserve later review annotations as supplied metadata instead of claiming to recompute them",
+    "write outputs only after expected summary validation"
+  ],
+  "bootstrap": {
+    "unit": "video",
+    "reps": 1000,
+    "seed": 20261103
+  },
+  "raw_generation_reaudit": false,
+  "api_calls": 0
+}

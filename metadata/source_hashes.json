@@ -196,7 +196,8 @@
     "target": "pyproject.toml",
     "source_group": "video-ooc",
     "original_sha256": "3e537ca8d49eb9f5a2ad52bc3ed958989b1baf35e90f54bad50d106c0606eace",
-    "modification": "none"
+    "modification": "Add explicit optional statistics dependency; original package metadata hash retained",
+    "published_sha256": "758b2fa5d336f8b629c5d9a3bc0e0a1b608e83e11de89516e57a321e60d9edd0"
   },
   {
     "target": "runners/supplemental/video_frames.py",

@@ -1,0 +1,11 @@
+{
+  "source": "actual verify_y4_server.py",
+  "original_sha256": "cf693bc93e249ea56caa48bcf08d08a5dc25a0b025141ef8e627b21bffc605ce",
+  "extracted_scope": "read-only source pairing, stage schema and condition coverage only",
+  "excluded_scope": [
+    "private SQLite billing ledger and cache readback",
+    "publishing or awaiting live judge completion",
+    "any API requests"
+  ],
+  "full_historical_financial_audit_claimed": false
+}
