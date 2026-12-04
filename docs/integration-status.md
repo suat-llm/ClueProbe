@@ -1,4 +1,4 @@
-# Integration status — 2026-12-02
+# Integration status — 2026-12-04
 
 | Component | Integrated | Remaining boundary |
 |---|---|---|
@@ -13,7 +13,7 @@
 | STAR preparation | Explicit run/video roots; source SHA and manual-review boundary preserved | Eight output files match original preparation byte-for-byte; cropping not rerun |
 | Mixed P0/P1 training/evaluation | Portable single-host launcher and original workers; canonical data/model checks; assigned GPUs only | Full original data/runtime needed; no GPU rerun; historical checkpoint137 recovery is explicit |
 | J1 / J5 / J6 | Portable frozen-profile J1 training and evaluations; J5 reuses byte-identical teacher608 driver with its own seed config | Archived frozen configs/data and confirmed adapters needed; MAIN human smoke gate retained; no GPU rerun |
-| Scientific statistics | Y2/Y3, J1/J5/J6 paired video-cluster bootstrap, STAR final replacement/grouping and Y4 coverage verified on frozen deliveries | Remaining MAIN/TEXT, closed-model and training generators identified but source access blocked; source-only collection helper supplied; financial/cache audits and workbook renderer are separate |
+| Scientific statistics | Y2/Y3, J1/J5/J6 paired, STAR, Y4 coverage, final eight-model MAIN/TEXT, closed MAIN/TEXT, teacher608 and mixed-SFT offline statistics verified on frozen deliveries | Closed LADDER/INDUCE worker/summary source remains missing; public data downloads and rendering separate; offline cache/ledger consistency is not invoice verification |
 
 This is an integration branch in progress, not a complete scientific reproduction release. Missing deployment modules are not replaced by legacy generic runners. Original source and collected results stay outside the repository. Results remain To be released.
 

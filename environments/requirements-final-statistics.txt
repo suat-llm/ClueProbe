@@ -1,0 +1,3 @@
+# Owner-verified final report environment: Python 3.10.21, NumPy 2.2.6.
+# Use a separate environment from other historical model/statistics runtimes.
+numpy==2.2.6

@@ -19,7 +19,7 @@ Workbook rendering is separate. The original Node renderer depends on `@oai/arti
 
 ## Remaining paper tables
 
-The owner-provided November 25 reproduction index now identifies the scripts and frozen inputs for MAIN/TEXT, closed models, teacher608, mixed SFT, STAR and paired comparisons. Their portable implementations are still being integrated. Some historical scripts combine publishing with paid scoring; never execute an `--execute` recovery command to recompute a report.
+The owner-provided November 25 reproduction index now identifies the scripts and frozen inputs for MAIN/TEXT, closed models, teacher608, mixed SFT, STAR and paired comparisons. Portable final MAIN/TEXT, closed MAIN/TEXT, teacher608 and mixed-SFT entries are now available below. Closed LADDER/INDUCE aggregation is still awaiting its actual worker/summary source. Some historical scripts combine publishing with paid scoring; never execute an `--execute` recovery command to recompute a report.
 
 `python scripts/calculate.py --workflow coverage ...` retains the structural generation audit. Coverage is not a semantic score.
 
@@ -71,8 +71,44 @@ python scripts/calculate.py --workflow y4-coverage \
 
 This reproduces only the read-only coverage portion of the actual final verifier. It checks acceptance-bound pending/scored hashes, unique ordered source pairing, unchanged answers/routing/protocol/stage keys, valid stage-result schemas, excluded retry IDs/counts, and equality with the published condition CSV. It does not import the campaign's live judge, wait for a process, call an API, publish to a shared directory, or open a private SQLite billing ledger. A coverage match is not an independent financial/cache audit or verification of semantic correctness.
 
-All actual data and computed outputs remain outside the public repository. Input download locations are To be released. Remaining MAIN/TEXT, closed-model and training table generators still need integration; the offline entries above are not a replacement for them.
+All actual data and computed outputs remain outside the public repository. Input download locations are To be released. Final MAIN/TEXT and training table generators are described below. Closed LADDER/INDUCE remains a separate missing source; the closed MAIN/TEXT report does not cover it.
 
 ## Remaining source acquisition
 
-See [source-only collection instructions](missing-statistics-sources.md) for the remaining original generators. The helper never executes collected code. Actual integration waits for those sources and their local dependencies.
+See [source-only collection instructions](missing-statistics-sources.md) for the remaining closed LADDER/INDUCE worker/summary source. The helper never executes collected code.
+
+
+## Final MAIN/TEXT and training reports
+
+These ports use the owner-provided December 2 source-and-input bundle. Its manifest and every listed file are verified before calculation and checked again afterward. Inputs remain read-only; outputs require a fresh directory outside the frozen bundle. The original source paths, SHA-256 identities and port changes are in [final_statistics_ports.json](../metadata/final_statistics_ports.json). The bundle, judgments and generated result tables are **To be released**, and are not committed here.
+
+Use a separate environment for the owner's verified Python 3.10.21 / NumPy 2.2.6 runtime:
+
+```bash
+python -m pip install -r environments/requirements-final-statistics.txt
+python scripts/calculate.py --workflow final --report main-text \
+  --bundle-root /path/to/final-statistics-bundle \
+  --output-dir outputs/final/main-text
+python scripts/calculate.py --workflow final --report closed-main \
+  --bundle-root /path/to/final-statistics-bundle \
+  --output-dir outputs/final/closed-main
+python scripts/calculate.py --workflow final --report teacher608 \
+  --bundle-root /path/to/final-statistics-bundle \
+  --output-dir outputs/final/teacher608
+python scripts/calculate.py --workflow final --report mixed \
+  --bundle-root /path/to/final-statistics-bundle \
+  --output-dir outputs/final/mixed
+```
+
+Add `--validate-only` to verify frozen sources and inputs without calculation or output creation. `--help` does not require NumPy. These commands read existing scores: they do not call judge APIs, import production workers, recover campaigns, or run GPU inference/training. HTML and workbook rendering are excluded.
+
+The bundle retains its original project-relative layout: `SHA256SUMS.json` at the root, with the original Qwen MAIN/TEXT, teacher608, v11 judge and historical analysis project directories beneath it. Do not flatten or selectively edit this layout. This is a frozen-final-delivery reproduction route, not a general metric command accepting arbitrary new judgments.
+
+- `main-text`: extracts the actual merged-dashboard analysis functions. The default expansion is the final 32B/Thinking pair with the frozen six-model history. It preserves strict row/source/protocol checks, the full/reference-complete/sensitivity views, unknown-reference rules and video-cluster bootstrap1000 seed20261031. It emits JSON metrics, paired intervals, quality, model configuration and source receipts. Historical delivery rendering and its receipt-derived display version are not reproduced.
+- `closed-main`: preserves archive/member safety, row integrity checks and comparison with the frozen original54-metric summary. It emits CSV/JSON reports for closed MAIN/TEXT only. Financial narrative and historical publishing are excluded; neither closed LADDER nor INDUCE is implied.
+- `teacher608`: uses the actual final scoring-summary script and extracted original v11 Wilson/metric helper. It preserves source-field, reference, run-signature, stored cache and ledger-consistency checks, as well as the original per-metric missing-reference handling. Unknown content is not silently converted into an incorrect answer. It reads local archived bookkeeping only; it does not verify a provider invoice or contact the provider. Paired statistics retain video-cluster1000 seed20261103.
+- `mixed`: retains the actual MAIN/common-valid-pair/INDUCE/VideoMME definitions and source split, prompt-token, frame-grid and parser checks. The changed two-class P1 prompt is still marked as not a pure same-prompt weight comparison. Its source manifest and reports are written under the new output directory, never over the frozen input manifest.
+
+Integration verification used the actual frozen inputs on Python3.9.6 / NumPy2.0.2, with that runtime recorded rather than represented as the owner's original runtime. MAIN/TEXT metrics, intervals, configuration and quality match archived values (integer/string values exact; float tolerance1e-12). The four available teacher608 CSVs other than paired p-values match byte-for-byte; paired differences are limited to floating-point last digits in the asymptotic p-value column within1e-12. All ten directly comparable mixed CSVs match byte-for-byte, including the three primary tables and per-question exports. The closed report verifies its original summary internally. This establishes offline calculation agreement, not independent semantic verification of the judge or a new model experiment.
+
+Every successful run writes `portable_reproduction.json` with actual Python/NumPy versions, bundle identity and portable-source hashes. Keep calculated outputs private until the dataset/results release.
