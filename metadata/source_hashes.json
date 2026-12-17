@@ -222,5 +222,16 @@
     "source_group": "verified repaired LLaVA runtime",
     "original_sha256": "63dfbe664e6f37eeb2cf5eef1918b637a8e39a459198593e5eee44a62b6e3588",
     "modification": "none"
+  },
+  {
+    "target": "statistics/reproduce_closed_ladder_induce.py",
+    "source_group": "December 17 closed LADDER/INDUCE final statistics bundle",
+    "original_sha256": "64df23f9b4b0a306038eb1ef1483259b418b95bae6c1ee1ccd1aa7693dbe4671",
+    "modification": "Require explicit frozen snapshot input and refuse output inside the input tree; preserve aggregation and CSV serialization",
+    "published_sha256": "e5de81527d20e8397526596a5cbd41b9219ceab66c596661f5c6a98beb9433f6",
+    "historical_source_sha256": {
+      "original/worker.py": "910899e6b2184aefe6003c9ba34509742c5f3f8ef9d917a2f535b7fff069362c",
+      "original/recovery_20261116/resume_once.py": "e531004c2c28197c0eb25787a544f2adaa64c190f88738ade8e493b8e6d20707"
+    }
   }
 ]

@@ -1,8 +1,8 @@
-# Collecting the remaining final statistics sources
+# Collecting historical final statistics sources
 
-The December 2 owner bundle supplied final MAIN/TEXT merged reports, closed MAIN/TEXT reports, teacher608 summaries and mixed-SFT comparisons. Their portable offline entries are documented in [statistics.md](statistics.md). The remaining missing item is the actual closed LADDER/INDUCE worker and its final summary calculation. Do not replace them with historical generic metrics or infer denominators from screenshots. Data/results already present in the execution archive do not substitute for the final calculation code.
+The December 2 owner bundle supplied final MAIN/TEXT merged reports, closed MAIN/TEXT reports, teacher608 summaries and mixed-SFT comparisons. Their portable offline entries are documented in [statistics.md](statistics.md). The December 17 owner bundle supplied the original closed LADDER/INDUCE worker and recovery source, and an offline extraction of its final aggregation. The verified CLI is also documented in [statistics.md](statistics.md). Do not replace them with historical generic metrics or infer denominators from screenshots. Data/results already present in the execution archive do not substitute for the final calculation code.
 
-The collection index retains the full original list for provenance, even though four groups have now been received. The outstanding group is closed LADDER/INDUCE aggregation. Some historical workers combine summary functions with paid judge execution. Collection must read their source without importing or running them.
+The collection index retains the full original list for provenance and future internal source audits. Some historical workers combine summary functions with paid judge execution. Collection must read their source without importing or running them.
 
 For the owner of the original projects:
 

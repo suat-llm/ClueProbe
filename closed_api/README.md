@@ -29,7 +29,7 @@ Results retain usage, returned model, response, prompt, input/video SHA, timing 
 
 ## Historical scope
 
-The team's final relay campaign used INDUCE video/swap/black, 3794 rows per model. LADDER and none were stopped; the earlier 6794/7784 plans must not be described as completed official runs. Gemini relay-channel injection and the accepted GPT alias belong to historical provenance. They are not applied as official-provider policies. This adapter can run LADDER if an explicit manifest is supplied, but no historical completion claim follows.
+The team's final relay campaign used INDUCE video/swap/black, 3794 rows per model. The final statistics also include the 405 archived GPT LADDER rows. Gemini LADDER and the INDUCE none condition are absent. See [the offline reproduction guide](../docs/statistics.md#final-closed-ladderinduce). Gemini relay-channel injection and the accepted GPT alias belong to historical provenance. They are not applied as official-provider policies. This adapter can run LADDER if an explicit manifest is supplied, but no historical completion claim follows.
 
 Results: **To be released**.
 

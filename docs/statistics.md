@@ -17,9 +17,9 @@ It reads existing judgments only: no model inference, API calls, retries or scor
 
 Workbook rendering is separate. The original Node renderer depends on `@oai/artifact-tool`; that dependency is not assumed to be publicly installable or included. This entry reproduces the statistics payload and checks published condition counts; it does not reproduce all paper figures or claim independent correctness of upstream judgments.
 
-## Remaining paper tables
+## Final paper tables
 
-The owner-provided November 25 reproduction index now identifies the scripts and frozen inputs for MAIN/TEXT, closed models, teacher608, mixed SFT, STAR and paired comparisons. Portable final MAIN/TEXT, closed MAIN/TEXT, teacher608 and mixed-SFT entries are now available below. Closed LADDER/INDUCE aggregation is still awaiting its actual worker/summary source. Some historical scripts combine publishing with paid scoring; never execute an `--execute` recovery command to recompute a report.
+The owner-provided November 25 reproduction index now identifies the scripts and frozen inputs for MAIN/TEXT, closed models, teacher608, mixed SFT, STAR and paired comparisons. Portable final MAIN/TEXT, closed MAIN/TEXT, teacher608 and mixed-SFT entries are now available below. The final closed LADDER/INDUCE aggregation is documented separately below. Some historical scripts combine publishing with paid scoring; never execute an `--execute` recovery command to recompute a report.
 
 `python scripts/calculate.py --workflow coverage ...` retains the structural generation audit. Coverage is not a semantic score.
 
@@ -71,11 +71,23 @@ python scripts/calculate.py --workflow y4-coverage \
 
 This reproduces only the read-only coverage portion of the actual final verifier. It checks acceptance-bound pending/scored hashes, unique ordered source pairing, unchanged answers/routing/protocol/stage keys, valid stage-result schemas, excluded retry IDs/counts, and equality with the published condition CSV. It does not import the campaign's live judge, wait for a process, call an API, publish to a shared directory, or open a private SQLite billing ledger. A coverage match is not an independent financial/cache audit or verification of semantic correctness.
 
-All actual data and computed outputs remain outside the public repository. Input download locations are To be released. Final MAIN/TEXT and training table generators are described below. Closed LADDER/INDUCE remains a separate missing source; the closed MAIN/TEXT report does not cover it.
+All actual data and computed outputs remain outside the public repository. Input download locations are To be released. Final closed LADDER/INDUCE, MAIN/TEXT and training table generators are described below.
 
-## Remaining source acquisition
+## Final closed LADDER/INDUCE
 
-See [source-only collection instructions](missing-statistics-sources.md) for the remaining closed LADDER/INDUCE worker/summary source. The helper never executes collected code.
+```bash
+python scripts/calculate.py --workflow closed-ladder-induce \
+  --input /path/to/snapshot_20261115T171917_674239Z \
+  --out outputs/closed-ladder-induce --check
+```
+
+The December 17 owner bundle supplied the original worker and recovery sources plus an offline extraction of the final aggregation. The public entry uses Python's standard library and records source identities in [source_hashes.json](../metadata/source_hashes.json). It requires the frozen snapshot's 13 judged JSONL files under `judged/`. With `--check`, include the original `metrics.csv` and `summary.json` alongside them. Public input download is **To be released**.
+
+The offline command checks input filenames, SHA-256, unique model/request keys and matching embedded references before calculating the table. It always checks the final CSV digest. With `--check`, it compares the CSV byte-for-byte and compares all 143 metric groups to the frozen summary. Outputs are `metrics.csv` and `metrics.json`. Use a separate output directory outside the snapshot.
+
+The snapshot contains 7,993 records. Each model has 3,794 INDUCE records across video, swap and black conditions. LADDER contributes only the 405 archived GPT rows. Gemini LADDER and INDUCE's no-video condition are absent. The calculation preserves exclusions for technical failures, invalid judgments, conflicting historical judgments and missing references. Use each metric's own denominator. The `ALL` channel aggregate overlaps the per-channel groups. Induction judgments are automatic first-pass assessments.
+
+This entry reads previously scored rows and does not run model inference, invoke the judge, or reconstruct runtime and billing fields.
 
 
 ## Final MAIN/TEXT and training reports
