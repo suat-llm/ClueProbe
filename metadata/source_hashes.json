@@ -123,7 +123,8 @@
     "target": "tools/join_references.py",
     "source_group": "video-ooc",
     "original_sha256": "f70e94d3160aeb277d7221bdc85fbf22424b11ed78ab503637be8c9e9fc45b8c",
-    "modification": "none"
+    "modification": "Add opt-in v11 judge input export; retain the original default join schema",
+    "published_sha256": "19088e1e9cf85852f5118ffde8c46d26503dec5b4247d876359523014f5dbb20"
   },
   {
     "target": "tests/test_evaluation.py",

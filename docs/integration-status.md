@@ -8,7 +8,7 @@
 | Three-stage judge | Frozen core, prompts, calibration/production utilities | Project 47 single-annotator reference traced; annotator identity/process not independently verified; induction human calibration not established |
 | Teacher608 training / evaluation | Actual training driver parameterized; numerical/AMP/roundtrip gates retained; explicit assigned GPU | Frozen input/evidence bundle required; full GPU training not rerun |
 | Thinking LADDER/INDUCE | Portable canonical wrapper, byte-identical original core and technical smoke acceptance CLI | Offline tests pass; exact environment/checkpoint and real GPU validation still required |
-| InternVL/InternVideo supplemental | Portable CLI paths and strict EOS checks integrated | Fresh-run only; GPU/runtime validation pending; see supplemental.md |
+| InternVL/InternVideo supplemental | Portable CLI paths and strict EOS checks integrated | InternVL passed the three-sample RTX 4090 technical check and offline judge input export; live scoring, full-manifest inference and InternVideo GPU validation remain pending. See [supplemental.md](supplemental.md). |
 | Repaired LLaVA | Extracted verified loader, restore421/all-tensor/equivalence checks, explicit paths and upstream source hashes | Fresh runs only; external exact LLaVA source and repaired Transformers runtime; GPU validation pending |
 | STAR preparation | Explicit run/video roots; source SHA and manual-review boundary preserved | Eight output files match original preparation byte-for-byte; cropping not rerun |
 | Mixed P0/P1 training/evaluation | Portable single-host launcher and original workers; canonical data/model checks; assigned GPUs only | Full original data/runtime needed; no GPU rerun; historical checkpoint137 recovery is explicit |
