@@ -139,15 +139,15 @@
     "target": "tests/test_evaluation.py",
     "source_group": "clueprobe",
     "original_sha256": "2f91b7ddacff4de6c915b689e62143f8ed224eb0e8ad6de5a554c81f0ae0bdb5",
-    "modification": "ClueProbe naming, relative paths and corresponding source identity updates",
-    "published_sha256": "31e0a91f7daa685822d87f8eb6d5cfc0fb0a556590d32615c6f98a829fc50c9f"
+    "modification": "ClueProbe naming, relative paths and corresponding source identity updates; read synthetic inputs from tests/fixtures",
+    "published_sha256": "1f423f732a5856788b573b79ff51c5e3103a73b9617d77a3657930e96d2bb25a"
   },
   {
     "target": "tests/test_manifest.py",
     "source_group": "clueprobe",
     "original_sha256": "ebd5aff92d604f19285f23f566830d9d5f1548283ca2552ab178189a154472ca",
-    "modification": "ClueProbe naming, relative paths and corresponding source identity updates",
-    "published_sha256": "dec225473e68f3a144cacdb41a20ce2e14eacfa37c1f0dbe24f00f6db7509c49"
+    "modification": "ClueProbe naming, relative paths and corresponding source identity updates; read synthetic inputs from tests/fixtures",
+    "published_sha256": "91f537bc743d4ff2c356a061d72a9d3b2a7a497434f6b9e6e0e6a0201de921fd"
   },
   {
     "target": "03_training/evaluate.py",

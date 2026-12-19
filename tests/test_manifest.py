@@ -25,5 +25,5 @@ class ManifestTest(unittest.TestCase):
         rows=[job(exp='LADDER',sample_id=s,item=s,variant=f'k{k}',input_mode='video',video_file='datasets/demo.mp4') for s in ['first','last'] for k in range(5)]
         validate_jobs(rows);self.assertEqual(len(smoke_jobs(rows)),10)
     def test_public_examples_are_valid_and_synthetic(self):
-        path=Path(__file__).resolve().parents[1]/'data/examples/inference_jobs.jsonl';rows=read_jsonl(path);self.assertEqual(validate_jobs(rows),15);self.assertTrue(all(r['sample_id'].startswith('demo_') for r in rows))
+        path=Path(__file__).resolve().parents[1]/'tests/fixtures/inference_jobs.jsonl';rows=read_jsonl(path);self.assertEqual(validate_jobs(rows),15);self.assertTrue(all(r['sample_id'].startswith('demo_') for r in rows))
 if __name__=='__main__':unittest.main()

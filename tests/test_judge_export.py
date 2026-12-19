@@ -21,7 +21,7 @@ class JudgeExportTests(unittest.TestCase):
     def test_join_and_export_feed_behavior_entry_point(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            jobs = read_jsonl(ROOT / "data/examples/inference_jobs.jsonl")
+            jobs = read_jsonl(ROOT / "tests/fixtures/inference_jobs.jsonl")
             source = next(row for row in jobs if row["exp"] == "INDUCE")
             common = {
                 **source,

@@ -7,7 +7,7 @@ from clueprobe.prompts import PROMPTS
 
 class EvaluationTest(unittest.TestCase):
     def setUp(self):
-        root=Path(__file__).resolve().parents[1];self.jobs=read_jsonl(root/'data/examples/inference_jobs.jsonl');self.refs=read_jsonl(root/'data/examples/judge_references.jsonl')
+        root=Path(__file__).resolve().parents[1];self.jobs=read_jsonl(root/'tests/fixtures/inference_jobs.jsonl');self.refs=read_jsonl(root/'tests/fixtures/judge_references.jsonl')
         self.rows=[{**j,'model_tag':'demo-model','model_version':'synthetic-v1','inference_status':'ok','final_answer':'final only','raw_answer':'<think>private reasoning</think>final only','thinking':'private reasoning','prompt_text':PROMPTS[j['prompt_id']].format(question=j['question'])} for j in self.jobs]
     def test_versioned_join_preserves_rows_and_excludes_reasoning(self):
         result=join_references(self.rows,self.refs);self.assertEqual(len(result),len(self.rows));self.assertEqual(result[0]['model_answer'],'final only');self.assertNotIn('thinking',result[0]);self.assertNotIn('raw_answer',result[0]);self.assertNotEqual(result[0]['variant'],result[1]['variant'])

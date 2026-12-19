@@ -20,7 +20,7 @@ class PublicLayout(unittest.TestCase):
 
     def test_local_links(self):
         pages = list((ROOT / 'docs').glob('*.md'))
-        for folder in ('', 'datasets', 'results', '02_ladder_induce/closed_api'):
+        for folder in ('', '02_ladder_induce/closed_api'):
             pages.append(ROOT / folder / 'README.md')
         for page in pages:
             for link in re.findall(r'\]\(([^)]+)\)', page.read_text(encoding='utf8')):

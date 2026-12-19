@@ -18,7 +18,7 @@ cd ClueProbe
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[statistics]'
-python tools/validate_manifest.py data/examples/inference_jobs.jsonl
+python tools/validate_manifest.py tests/fixtures/inference_jobs.jsonl
 python -m unittest discover -s tests -q
 ```
 
@@ -44,16 +44,17 @@ Keep model environments separate. Install a compatible PyTorch and CUDA build, t
 | Source videos | [Charades](https://prior.allenai.org/projects/charades) and [Ego4D](https://ego4d-data.org/docs/start-here/) | `datasets/videos/` |
 | Base checkpoints | Upstream model repositories below | `models/` |
 
-Follow each dataset's access terms. See [media layout and checks](datasets/README.md) for the exact filenames, muted video versions and black control. Raw videos, training evidence and the original scored bundles are separate from the aggregate tables.
+Follow each dataset's access terms. See [media layout and checks](docs/data.md) for the exact filenames, muted video versions and black control. Raw videos, training evidence and the original scored bundles are separate from the aggregate tables.
 
-After publication, set `LABELS_REPO`, `ADAPTERS_REPO` and `RESULTS_REPO` to the published Hub repository IDs. Use the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) in a download environment.
+The [download script](scripts/download.py) creates only the requested destination and verifies each file against the checksums in this checkout. Run the preview without credentials or network access. After publication, set `LABELS_REPO`, `ADAPTERS_REPO` and `RESULTS_REPO` to the corresponding Hub IDs in `organization/repository` format.
 
 ```bash
+python scripts/download.py all --dry-run
 python -m pip install -U huggingface_hub
-hf download "${LABELS_REPO:?Pending release}" --repo-type dataset --local-dir datasets/labels
-hf download "${ADAPTERS_REPO:?Pending release}" --local-dir models
-hf download "${RESULTS_REPO:?Pending release}" --repo-type dataset --local-dir results/hub
+python scripts/download.py all
 ```
+
+Select `labels`, `adapters` or `results` instead of `all` for a single download. The script skips verified files and stops if existing content differs. It does not download licensed videos or base checkpoints.
 
 Download only the checkpoints needed for your experiment. MAIN and Thinking verify the snapshot directory and commit. Keep the Hugging Face cache layout for those models.
 
@@ -265,4 +266,4 @@ See the [statistics guide](docs/statistics.md) for paired comparisons, STAR lang
 
 ## Results and provenance
 
-**To be released.** The planned tables cover MAIN/TEXT, LADDER/INDUCE, fine-tuning comparisons and supplementary experiments. The [results index](results/README.md) describes the files. Refer to the [source receipts](metadata/source_hashes.json), [statistics ports](metadata/final_statistics_ports.json) and [third-party notices](THIRD_PARTY_NOTICES.md) when reporting a reproduction.
+**To be released.** The planned tables cover MAIN/TEXT, LADDER/INDUCE, fine-tuning comparisons and supplementary experiments. The [results index](docs/results.md) describes the files. Refer to the [source receipts](metadata/source_hashes.json), [statistics ports](metadata/final_statistics_ports.json) and [third-party notices](THIRD_PARTY_NOTICES.md) when reporting a reproduction.

@@ -1,0 +1,43 @@
+{
+  "labels": {
+    "repo": null,
+    "files": {
+      "induce_jobs.jsonl": "d37b73e11159f88e4968afd528dd2fa41d98f644d8c75ba05750e045de304da3",
+      "inference_jobs.jsonl": "e17588d91ee7040f7bc77ce48f20fb3883505937e4e275e9f218d548b0f3d702",
+      "judge_reference.jsonl": "e954cfe802d7b32d011625a8c1ec2ac9031749e1bf7175da90249215b59cc607",
+      "main_eval_1721.jsonl": "d3190b494620b5170ea9cc1d2ca6426c16bd1df0aca94940f1db5fb4b5717365",
+      "main_references.jsonl": "7878a1ce6f35cccd9c8c1cc3eb66b339b190014a92537b3d240ac232f11d1fb1"
+    }
+  },
+  "adapters": {
+    "repo": null,
+    "files": {
+      "mixed/binary/adapter_config.json": "e60dd96b20b60d2abe1a5c59de01cb65c976d172b28f599ca52df49c01281ef9",
+      "mixed/binary/adapter_model.safetensors": "6469517058959b4198477d633780a131c544f700dd44a070e98a0172cc161422",
+      "mixed/ternary/adapter_config.json": "82bc54bb1220b0489020ff7879b6f8595079e80fcd266864dd9c25ba67a84c7f",
+      "mixed/ternary/adapter_model.safetensors": "9a25bb1f4f5a7394f56b63f54873fca3ee09934a080d64c3b4162ab32051d2c0",
+      "teacher608/binary/adapter_config.json": "f54ae19336b552ebc1177902704348909caf14056942c6201ef2aad7edcdf40c",
+      "teacher608/binary/adapter_model.safetensors": "cc1379781701317c3bac8bc1bee0fee0707250b647ca55a95cb4092df610bc8e",
+      "teacher608/ternary/adapter_config.json": "f54ae19336b552ebc1177902704348909caf14056942c6201ef2aad7edcdf40c",
+      "teacher608/ternary/adapter_model.safetensors": "a75225bea781321250492c79fa7673cad38e04aabf6d880cbe343952f9be3eb7"
+    }
+  },
+  "results": {
+    "repo": null,
+    "files": {
+      "closed-ladder-induce/metrics.csv": "bd2b0c5f18d8dd1794627284605b76ab4938311149f3beabcc3d1b78862fc2f2",
+      "closed-ladder-induce/metrics.json": "7a74a1da20183a139ff8652bd7e2a2bd6fdfaea87b62fd5ed6f5d1c17c78d91d",
+      "closed-main/analysis.json": "a52f58bcebbf311b060de273e72c49e4d6f68ca32504150f8d3c10efe82686a4",
+      "j1-j5-j6/groups.csv": "af5f1280eed7b41ab149d6072e5b6b6b61c21867a596596a47f966bda63d6e5a",
+      "j1-j5-j6/paired.csv": "4514f00a6a469da59719ce6e7097aca02ba6c097f0ae5ce5c9919843873df0ca",
+      "main-text/paired_intervals.json": "44a9f42cd7c734b014d6f0ad77c8fdcedd9777807d71324faf80e1d313cff9ba",
+      "main-text/strict_metrics.json": "51a01c0373fa64598dcbe2c9b070198fcf954d7cdf13a92bd11a67bfb8f04d5e",
+      "mixed/analysis.json": "f3dfe560951ea0f33e665fe3d74ea72d376e0f28b94f190671f7dec2eecc0d18",
+      "star/metrics.json": "f89cf127404c2db3c3c08ce628fee13309b8c8d570f7e82ad102ef96bd30896e",
+      "teacher608/metrics.json": "d712e1bb9345bd24cd4568297a0f7a65459c8a3baea2034c76275dc2a4baebed",
+      "teacher608/paired_statistics.json": "aff72dc3e27e60a7590212807dc024c3531f1a63b42a89c066cc4cdd0a844fc2",
+      "y2-y3/metrics.json": "be7acdbeb1f005f55259608588ebe2f7e1ef61c919b58f7db34ad632ad6eb2d0",
+      "y4/coverage.csv": "88ab7ddd98b550c29daf3f73fa7d782d431619ec348959fe19d5edfcffb05372"
+    }
+  }
+}

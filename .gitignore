@@ -1,7 +1,5 @@
 # Ignore dataset content changes
 /datasets/**
-!/datasets/.gitkeep
-!/datasets/README.md
 
 __pycache__/
 *.pyc
@@ -17,13 +15,9 @@ runs/
 *.log
 
 /data/**
-!/data/examples/
-!/data/examples/**
 /models/**
-!/models/.gitkeep
 
 /results/**
-!/results/README.md
 /build/
 /dist/
 /05_evaluation/calibration200/
