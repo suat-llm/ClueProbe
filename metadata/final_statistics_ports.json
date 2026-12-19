@@ -3,27 +3,28 @@
   "original_bundle_manifest_files": 167,
   "ports": [
     {
-      "source": "video_ooc_qwen_main_text_20261104/postprocess/charts/merge_dashboard.py",
+      "source": "clueprobe_qwen_main_text_20261104/postprocess/charts/merge_dashboard.py",
       "original_sha256": "1d712973b57dc04068328db06587b088c8bbb39a7c6fa7bcfb0965e759cf49d5",
-      "target": "statistics/final/main_text.py",
+      "target": "06_statistics/final/main_text.py",
       "changes": [
-        "extract original pure analysis functions and constants; exclude HTML publishing and historical Node check"
+        "extract original pure analysis functions and constants; exclude HTML publishing and historical Node check",
+        "ClueProbe naming, relative paths and corresponding source identity updates"
       ],
-      "published_sha256": "3e3870fa986e27f5b8dea4ab26a9646cb6518fa946c8915f528535a3805af68b"
+      "published_sha256": "918bf14168bc3cf9c8bd609be675981646598e7b13da38232f76569e57b4c80f"
     },
     {
-      "source": "video_ooc_judge_v11/finalize_production.py",
+      "source": "clueprobe_judge_v11/finalize_production.py",
       "original_sha256": "6d20145a8f7141ae6d6fc2c9d659c1d1adb78842abb94f08065e115ce3e50524",
-      "target": "statistics/final/metric_protocol.py",
+      "target": "06_statistics/final/metric_protocol.py",
       "changes": [
         "extract original Wilson and summary functions only; no production exporter"
       ],
       "published_sha256": "83ea32e8c4b00d6ad03505d256b1a027469b4dd0932924046feaec2f3b373c45"
     },
     {
-      "source": "video_ooc_train_teacher608_20261102/judge_pending/finalize_train_scoring.py",
+      "source": "clueprobe_train_teacher608_20261102/judge_pending/finalize_train_scoring.py",
       "original_sha256": "05d88af12596f6210439b22cd94e19e64e83671737b20ea72a9c8c7730f1901e",
-      "target": "statistics/final/teacher608.py",
+      "target": "06_statistics/final/teacher608.py",
       "changes": [
         "bind external frozen data and output roots",
         "use extracted in-repo metric helper; no external source imports"
@@ -31,9 +32,9 @@
       "published_sha256": "ad1b852613cd04239226319343ebc1f34d4c8482140c5a1a30fa4f61f3dab8b1"
     },
     {
-      "source": "video_ooc_qwen_main_text_20261104/closed_results_ds_20261113/report_20261114/analyze.py",
+      "source": "clueprobe_qwen_main_text_20261104/closed_results_ds_20261113/report_20261114/analyze.py",
       "original_sha256": "59f17a277e25d001706c1c6712152bd4e4e24dc98c7604ce6b38b843abcd9c11",
-      "target": "statistics/final/closed_main.py",
+      "target": "06_statistics/final/closed_main.py",
       "changes": [
         "explicit roots; original archive/member/summary checks retained",
         "replace observed outcome count literals with frozen summary counts",
@@ -42,9 +43,9 @@
       "published_sha256": "3c92890599e480ef601165bb4485c3a963d805c24e5b6517d0c6f2495ef890be"
     },
     {
-      "source": "video_ooc_qwen_main_text_20261104/train_followup/comparison_mixed_20261113/analyze.py",
+      "source": "clueprobe_qwen_main_text_20261104/train_followup/comparison_mixed_20261113/analyze.py",
       "original_sha256": "52469648f34f89edb6885b0913d13091e7016d2c7a1b05f71cea9969ac128afe",
-      "target": "statistics/final/mixed.py",
+      "target": "06_statistics/final/mixed.py",
       "changes": [
         "explicit input/teacher/output roots; no frozen input overwritten",
         "keep split/prompt/grid/parser and grouping math; output truncation count instead of hardcoded observed count",

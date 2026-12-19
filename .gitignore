@@ -21,3 +21,12 @@ runs/
 !/data/examples/**
 /models/**
 !/models/.gitkeep
+
+/results/**
+!/results/README.md
+/build/
+/dist/
+/05_evaluation/calibration200/
+/05_evaluation/*.jsonl
+/05_evaluation/original06*
+/clueprobe_judged_*/

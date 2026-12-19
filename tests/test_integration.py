@@ -10,8 +10,8 @@ class IntegrationTests(unittest.TestCase):
   def constants(path):
    for n in ast.parse(path.read_text()).body:
     if isinstance(n,ast.Assign) and any(getattr(t,'id','')=='PROMPTS' for t in n.targets):return ast.literal_eval(n.value)
-  base=constants(ROOT/'closed_api/prompts.py')
-  for path in ['runners/main_text/run_qwen.py','runners/ladder_induce/run_qwen2b.py','training/evaluate.py']:
+  base=constants(ROOT/'02_ladder_induce/closed_api/prompts.py')
+  for path in ['01_main_text/qwen/run_qwen.py','02_ladder_induce/open_models/run_qwen2b.py','03_training/evaluate.py']:
    self.assertEqual(base,constants(ROOT/path))
  def test_dispatch_help_reaches_real_runner(self):
   for runner,flag in [('qwen-main-text','--model-revision'),('closed-official','--provider'),('qwen2b','--model-path')]:

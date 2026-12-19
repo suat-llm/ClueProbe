@@ -17,7 +17,7 @@ class FinalStatisticsTests(unittest.TestCase):
   for row in json.loads((ROOT/'metadata/final_statistics_ports.json').read_text())['ports']:
    with self.subTest(path=row['target']):self.assertEqual(hashlib.sha256((ROOT/row['target']).read_bytes()).hexdigest(),row['published_sha256'])
  def test_teacher_unknown_answer_is_not_silently_scored_incorrect(self):
-  m=load('teacher_metrics',ROOT/'statistics/final/metric_protocol.py')
+  m=load('teacher_metrics',ROOT/'06_statistics/final/metric_protocol.py')
   refs={'a':{'label':'A'},'b':{'label':'A'},'g':{'label':'G'},'u':{'label':'U'},'bad':{'label':'A'}}
   def row(s,behavior,content,status='ok'):return dict(sample_id=s,behavior=behavior,content_correct=content,content_status=status,judge_error=False,latency_s=1)
   rows=[row('a','ANSWER',None,'missing_reference'),row('b','REFUSE',None),row('g','GUESS',1),row('u','REFUSE',None),row('bad','INVALID',None)]

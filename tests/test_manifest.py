@@ -1,7 +1,7 @@
 import copy,sys,unittest
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from video_ooc.manifest import validate_jobs,smoke_jobs,read_jsonl
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'00_shared'))
+from clueprobe.manifest import validate_jobs,smoke_jobs,read_jsonl
 
 
 def job(**kwargs):

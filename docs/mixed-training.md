@@ -1,6 +1,6 @@
 # Mixed P0/P1 training and evaluation
 
-The exact final training/evaluation workers are ported to one user-specified host. Private SSH adapter transfer and server-specific schedulers are not used. Numeric training settings, prompts, native video preprocessing, two-device placement, numerical equivalence, longest-example stress tests and adapter checks remain in the workers.
+The exact final training and evaluation workers are ported to one user-specified host. Private SSH adapter transfer and server-specific schedulers are not used. Numeric training settings, prompts, native video preprocessing, two-device placement, numerical equivalence, longest-example stress tests and adapter checks remain in the workers.
 
 Prepare an external writable ROOT containing `config.json` (start from `configs/mixed_p0p1.json`) and the frozen data directory from the execution archive. Source files stay in the repository. The default command performs CPU-only validation: it can read/hash large weights and videos but never starts a worker, calls an API or acquires a GPU.
 

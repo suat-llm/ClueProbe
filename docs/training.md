@@ -1,6 +1,6 @@
 # Teacher608 training deployment
 
-`training/train_teacher608.py` ports the actual tail_v2_1 driver. It retains assistant-tail loss, BF16 AMP/full-loss equivalence, gradient checks, adapter and optimizer roundtrip checks, fixed optimizer/hyperparameters, split handling and versioned checkpoint signatures. It does not substitute a generic SFT implementation.
+`03_training/train_teacher608.py` ports the actual tail_v2_1 driver. It retains assistant-tail loss, BF16 AMP/full-loss equivalence, gradient checks, adapter and optimizer roundtrip checks, fixed optimizer/hyperparameters, split handling and versioned checkpoint signatures. It does not substitute a generic SFT implementation.
 
 ```bash
 python scripts/get_answers.py --runner train-teacher608 \

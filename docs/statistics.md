@@ -4,8 +4,8 @@
 
 ```bash
 python scripts/calculate.py --workflow y2y3 \
-  --package /path/to/final_judged_package.zip \
-  --inventory /path/to/n21_source_inventory.json \
+  --package datasets/statistics/final_judged_package.zip \
+  --inventory datasets/statistics/n21_source_inventory.json \
   --output outputs/y2y3/reproduced.json
 ```
 
@@ -29,12 +29,12 @@ Install `python -m pip install -r environments/requirements-statistics.txt` (or 
 
 ```bash
 python scripts/calculate.py --workflow paired \
-  --pairs-csv /path/to/final_per_question_paired_audit.csv \
-  --reference-summary /path/to/final_paired_summary.json \
+  --pairs-csv datasets/statistics/final_per_question_paired_audit.csv \
+  --reference-summary datasets/statistics/final_paired_summary.json \
   --output-dir outputs/paired
 ```
 
-Alternatively use `--input /path/to/frozen_final_input.json` instead of `--pairs-csv`. The normalized input is the original owner's format; `--reference-summary` is optional in that mode. Draft inputs are rejected. Always use a fresh output directory.
+Alternatively use `--input datasets/statistics/frozen_final_input.json` instead of `--pairs-csv`. The normalized input is the original owner's format; `--reference-summary` is optional in that mode. Draft inputs are rejected. Always use a fresh output directory.
 
 The unchanged original metric definitions implement A-Acc, A-FR, G-Appr, G-FR, G-Hit, U-Ref, equal-class Avg, and normalized mutual information ES. Content metrics exclude missing references; behavior metrics retain eligible refusal responses. Paired denominators use only questions eligible in both conditions. Video clusters are resampled with replacement1000 times using seed20261103, with shared weights for both sides. Avg and ES are recomputed in each draw. The accumulation uses exact-count NumPy einsum rather than platform BLAS matrix multiplication; sampled weights and resulting statistical definitions are unchanged.
 
@@ -46,10 +46,10 @@ Outputs include full-precision CSV audit tables and `paired_summary.json`. No ob
 
 ```bash
 python scripts/calculate.py --workflow star \
-  --judgments /path/to/base_and_guess_aware.jsonl /path/to/mixed.jsonl \
-  --replacement /path/to/single_repair_judgment.jsonl \
-  --replacement-raw /path/to/single_repair_generation.jsonl \
-  --reference-summary /path/to/final_star_summary.json \
+  --judgments datasets/statistics/base_and_guess_aware.jsonl datasets/statistics/mixed.jsonl \
+  --replacement datasets/statistics/single_repair_judgment.jsonl \
+  --replacement-raw datasets/statistics/single_repair_generation.jsonl \
+  --reference-summary datasets/statistics/final_star_summary.json \
   --output outputs/star/statistics.json
 ```
 
@@ -61,11 +61,11 @@ The actual final scored delivery has passed this check. Prior generated token ar
 
 ```bash
 python scripts/calculate.py --workflow y4-coverage \
-  --pending /path/to/pending_original.jsonl \
-  --judged /path/to/judged_y4.jsonl \
-  --acceptance /path/to/final_acceptance.json \
-  --invalid-retries /path/to/retry_invalid.jsonl \
-  --reference-counts /path/to/counts_by_condition.csv \
+  --pending datasets/statistics/pending_original.jsonl \
+  --judged datasets/statistics/judged_y4.jsonl \
+  --acceptance datasets/statistics/final_acceptance.json \
+  --invalid-retries datasets/statistics/retry_invalid.jsonl \
+  --reference-counts datasets/statistics/counts_by_condition.csv \
   --output-dir outputs/y4
 ```
 
@@ -77,7 +77,7 @@ All actual data and computed outputs remain outside the public repository. Input
 
 ```bash
 python scripts/calculate.py --workflow closed-ladder-induce \
-  --input /path/to/snapshot_20261115T171917_674239Z \
+  --input datasets/statistics/snapshot_20261115T171917_674239Z \
   --out outputs/closed-ladder-induce --check
 ```
 
@@ -92,23 +92,23 @@ This entry reads previously scored rows and does not run model inference, invoke
 
 ## Final MAIN/TEXT and training reports
 
-These ports use the owner-provided December 2 source-and-input bundle. Its manifest and every listed file are verified before calculation and checked again afterward. Inputs remain read-only; outputs require a fresh directory outside the frozen bundle. The original source paths, SHA-256 identities and port changes are in [final_statistics_ports.json](../metadata/final_statistics_ports.json). The bundle, judgments and generated result tables are **To be released**, and are not committed here.
+These ports use the owner-provided December 2 source-and-input bundle. Its manifest and every listed file are verified before calculation and checked again afterward. Inputs remain read-only; outputs require a fresh directory outside the frozen bundle. The source paths (normalized to ClueProbe), SHA-256 identities and port changes are in [final_statistics_ports.json](../metadata/final_statistics_ports.json). The bundle, judgments and generated result tables are **To be released**, and are not committed here.
 
 Use a separate environment for the owner's verified Python 3.10.21 / NumPy 2.2.6 runtime:
 
 ```bash
 python -m pip install -r environments/requirements-final-statistics.txt
 python scripts/calculate.py --workflow final --report main-text \
-  --bundle-root /path/to/final-statistics-bundle \
+  --bundle-root datasets/statistics/final-statistics-bundle \
   --output-dir outputs/final/main-text
 python scripts/calculate.py --workflow final --report closed-main \
-  --bundle-root /path/to/final-statistics-bundle \
+  --bundle-root datasets/statistics/final-statistics-bundle \
   --output-dir outputs/final/closed-main
 python scripts/calculate.py --workflow final --report teacher608 \
-  --bundle-root /path/to/final-statistics-bundle \
+  --bundle-root datasets/statistics/final-statistics-bundle \
   --output-dir outputs/final/teacher608
 python scripts/calculate.py --workflow final --report mixed \
-  --bundle-root /path/to/final-statistics-bundle \
+  --bundle-root datasets/statistics/final-statistics-bundle \
   --output-dir outputs/final/mixed
 ```
 

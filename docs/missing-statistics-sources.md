@@ -12,7 +12,7 @@ python tools/collect_statistics_sources.py \
   --output-dir NEW_INTERNAL_SOURCE_PACKAGE
 ```
 
-The workspace is the parent containing the original `video_ooc_qwen_main_text_20261104` and `video_ooc_train_teacher608_20261102` directories, not the public ClueProbe checkout. The output must be a fresh directory outside that workspace.
+The workspace is the parent containing the original `clueprobe_qwen_main_text_20261104` and `clueprobe_train_teacher608_20261102` directories, not the public ClueProbe checkout. The output must be a fresh directory outside that workspace.
 
 The tool copies only Python source for the indexed entry points and adjacent helpers, retains bytes and SHA, and lists missing or withheld files in `inventory.json`. It does not import collected modules, invoke SSH, execute recovery/`--execute` commands, read API key files, or collect raw data, model weights or result files. Known credential/private-key patterns and sensitive filenames are withheld. The output is an internal source-review bundle, not an automatically approved public release.
 

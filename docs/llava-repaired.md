@@ -2,7 +2,7 @@
 
 This port reuses the verified repaired loader: restore all421 vision tensors, compare all named loaded checkpoint tensors, check finite values and tokenizer resizing, then validate the last-position-only logit projection. Generation keeps64 frames, greedy256 tokens, the original visual configuration, and staged vision/decoder GPU placement.
 
-Install a separate environment using `environments/requirements-llava.txt`. The previous Transformers5.x recipe was obsolete. The repaired environment requires Transformers4.40.0.dev0 from the recorded commit and tokenizers0.15.2. Obtain the matching LLaVA source under upstream terms. The adapter checks every recorded upstream Python source hash against `runners/llava_repaired/upstream_source_hashes.json` before loading a model; a current upstream checkout may differ and is not silently accepted.
+Install a separate environment using `environments/requirements-llava.txt`. The previous Transformers5.x recipe was obsolete. The repaired environment requires Transformers4.40.0.dev0 from the recorded commit and tokenizers0.15.2. Obtain the matching LLaVA source under upstream terms. The adapter checks every recorded upstream Python source hash against `02_ladder_induce/llava_repaired/upstream_source_hashes.json` before loading a model; a current upstream checkout may differ and is not silently accepted.
 
 Prepare `RUN_ROOT/data/inference_jobs.jsonl` with the eight-field LADDER/INDUCE schema, plus relative video paths. This is a fresh-run adapter; do not mix the archived old8 rows with a new full run. The historical remaining6786 campaign is not imposed on newly supplied full manifests.
 

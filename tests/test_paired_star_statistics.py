@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 def load(name,file):
- s=importlib.util.spec_from_file_location(name,ROOT/'statistics'/file);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
+ s=importlib.util.spec_from_file_location(name,ROOT/'06_statistics'/file);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 class PairedStarStatistics(unittest.TestCase):
  def test_offline_dispatch_help(self):
   for workflow,flag in [('paired','--pairs-csv'),('star','--replacement-raw')]:

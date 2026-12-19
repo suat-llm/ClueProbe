@@ -3,9 +3,9 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from video_ooc.evaluation import join_references
-from video_ooc.manifest import read_jsonl, write_jsonl
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00_shared"))
+from clueprobe.evaluation import join_references
+from clueprobe.manifest import read_jsonl, write_jsonl
 
 
 def judge_v11_input(row):

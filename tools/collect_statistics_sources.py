@@ -1,8 +1,8 @@
 """Collect missing final statistics source only; never import or execute collected code."""
 import argparse,ast,hashlib,json,re,sys
 from pathlib import Path
-QWEN='video_ooc_qwen_main_text_20261104'
-TEACHER='video_ooc_train_teacher608_20261102'
+QWEN='clueprobe_qwen_main_text_20261104'
+TEACHER='clueprobe_train_teacher608_20261102'
 ENTRIES={
  'main_text':QWEN+'/postprocess/charts/merge_dashboard.py',
  'closed_main_report':QWEN+'/closed_results_ds_20261113/report_20261114/analyze.py',
@@ -22,8 +22,13 @@ def collect(workspace,output,includes=()):
  candidates=set();found={};missing={}
  for label,relative in ENTRIES.items():
   path=workspace/relative
+  if not path.exists():
+   folder, tail = relative.split('/', 1)
+   matches = list(workspace.glob('*_' + folder.removeprefix('clueprobe_')))
+   if len(matches)==1:
+    path=matches[0]/tail
   if path.is_file():
-   found[label]=relative;candidates.add(path)
+   found[label]=str(path.relative_to(workspace));candidates.add(path)
    # Sibling and direct parent helpers cover static imports in the supplied index.
    # Explicit includes can add deeper/project-specific helper trees.
    candidates.update(path.parent.glob('*.py'));candidates.update(path.parent.parent.glob('*.py'))

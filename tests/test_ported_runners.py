@@ -13,12 +13,12 @@ class PortedRunners(unittest.TestCase):
    row=dict(exp='INDUCE',sample_id='synthetic',item=None,variant='v0',question='Synthetic?',video_file=None,prompt_id='P0',input_mode='none')
    (run/'data/inference_jobs.jsonl').write_text(json.dumps(row)+'\n')
    args=['--root',str(run),'--model-path',str(p/'checkpoint'),'--llava-repo',str(p/'upstream'),'--gpu-index','0','--validate-only']
-   r=subprocess.run([sys.executable,str(ROOT/'runners/llava_repaired/run_llava.py'),*args],capture_output=True,text=True)
+   r=subprocess.run([sys.executable,str(ROOT/'02_ladder_induce/llava_repaired/run_llava.py'),*args],capture_output=True,text=True)
    self.assertNotEqual(r.returncode,0);self.assertFalse((run/'results').exists());self.assertFalse((run/'STOP.json').exists())
  def test_training_missing_evidence_fails_before_gpu_or_outputs(self):
   with tempfile.TemporaryDirectory() as d:
    p=Path(d);args=['--run-root',str(p/'run'),'--evidence-root',str(p/'evidence'),'--config',str(ROOT/'configs/teacher608.json'),'--model-path',str(p/'checkpoint'),'--video-dir',str(p/'videos'),'--gpu-index','0','--validate-only']
-   r=subprocess.run([sys.executable,str(ROOT/'training/train_teacher608.py'),*args],capture_output=True,text=True)
+   r=subprocess.run([sys.executable,str(ROOT/'03_training/train_teacher608.py'),*args],capture_output=True,text=True)
    self.assertNotEqual(r.returncode,0);self.assertIn('Missing required evidence/input',r.stderr);self.assertFalse((p/'run').exists())
  def test_thinking_record_protocol_and_termination_validation(self):
   # Isolated process avoids module-name collisions among archived runner cores.
@@ -39,6 +39,6 @@ try:m.validate_record(r,j,'synthetic-protocol',{151645})
 except ValueError:pass
 else:raise AssertionError('unknown termination accepted')
 """
-  r=subprocess.run([sys.executable,'-c',code,str(ROOT/'runners/thinking')],capture_output=True,text=True)
+  r=subprocess.run([sys.executable,'-c',code,str(ROOT/'02_ladder_induce/thinking')],capture_output=True,text=True)
   self.assertEqual(r.returncode,0,r.stderr)
 if __name__=='__main__':unittest.main()

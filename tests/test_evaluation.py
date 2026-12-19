@@ -1,9 +1,9 @@
 import sys,unittest
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from video_ooc.manifest import read_jsonl
-from video_ooc.evaluation import join_references,audit_results
-from video_ooc.prompts import PROMPTS
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'00_shared'))
+from clueprobe.manifest import read_jsonl
+from clueprobe.evaluation import join_references,audit_results
+from clueprobe.prompts import PROMPTS
 
 class EvaluationTest(unittest.TestCase):
     def setUp(self):
