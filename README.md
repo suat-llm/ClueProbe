@@ -6,7 +6,7 @@
 
 [Quick start](#quick-start) · [Downloads](#downloads) · [Experiments](#run-the-experiments) · [Scoring](#judge-model-answers) · [Statistics](#reproduce-the-statistics) · [Implementation status](docs/integration-status.md)
 
-> **Preview under active development.** The code and synthetic examples are available now. ClueProbe labels, fine-tuned adapters and result tables are pending release on Hugging Face. Some workflows also require archived execution records. The [integration checklist](docs/integration-status.md) distinguishes offline validation from GPU and API runs.
+> **Preview under active development.** The code and synthetic examples are available now. The Hugging Face repositories are private during team review. Public access is pending. Some workflows also require archived execution records. The [integration checklist](docs/integration-status.md) distinguishes offline validation from GPU and API runs.
 
 ## Quick start
 
@@ -38,15 +38,15 @@ Keep model environments separate. Install a compatible PyTorch and CUDA build, t
 
 | Resource | Source | Destination relative to this checkout |
 | --- | --- | --- |
-| Questions and references | Hugging Face dataset · pending | `datasets/labels/` |
-| Fine-tuned LoRA adapters | Hugging Face model repository · pending | `models/teacher608/` and `models/mixed/` |
-| Aggregate tables | Hugging Face dataset · pending | `results/hub/` |
+| Questions and references | [suat-llm/ClueProbe-Labels](https://huggingface.co/datasets/suat-llm/ClueProbe-Labels) · private | `datasets/labels/` |
+| Fine-tuned LoRA adapters | [suat-llm/ClueProbe-Adapters](https://huggingface.co/suat-llm/ClueProbe-Adapters) · private | `models/teacher608/` and `models/mixed/` |
+| Aggregate tables | [suat-llm/ClueProbe-Results](https://huggingface.co/datasets/suat-llm/ClueProbe-Results) · private | `results/hub/` |
 | Source videos | [Charades](https://prior.allenai.org/projects/charades) and [Ego4D](https://ego4d-data.org/docs/start-here/) | `datasets/videos/` |
 | Base checkpoints | Upstream model repositories below | `models/` |
 
 Follow each dataset's access terms. See [media layout and checks](docs/data.md) for the exact filenames, muted video versions and black control. Raw videos, training evidence and the original scored bundles are separate from the aggregate tables.
 
-The [download script](scripts/download.py) creates only the requested destination and verifies each file against the checksums in this checkout. Run the preview without credentials or network access. After publication, set `LABELS_REPO`, `ADAPTERS_REPO` and `RESULTS_REPO` to the corresponding Hub IDs in `organization/repository` format.
+The [download script](scripts/download.py) creates only the requested destination and verifies each file against the checksums in this checkout. Run the preview without credentials or network access. The repository IDs are configured in [downloads.json](configs/downloads.json). During review, members with access must sign in using `hf auth login` before downloading. Other readers can run the offline preview and the synthetic tests.
 
 ```bash
 python scripts/download.py all --dry-run

@@ -1,6 +1,6 @@
 {
   "labels": {
-    "repo": null,
+    "repo": "suat-llm/ClueProbe-Labels",
     "files": {
       "induce_jobs.jsonl": "d37b73e11159f88e4968afd528dd2fa41d98f644d8c75ba05750e045de304da3",
       "inference_jobs.jsonl": "e17588d91ee7040f7bc77ce48f20fb3883505937e4e275e9f218d548b0f3d702",
@@ -10,7 +10,7 @@
     }
   },
   "adapters": {
-    "repo": null,
+    "repo": "suat-llm/ClueProbe-Adapters",
     "files": {
       "mixed/binary/adapter_config.json": "e60dd96b20b60d2abe1a5c59de01cb65c976d172b28f599ca52df49c01281ef9",
       "mixed/binary/adapter_model.safetensors": "6469517058959b4198477d633780a131c544f700dd44a070e98a0172cc161422",
@@ -23,7 +23,7 @@
     }
   },
   "results": {
-    "repo": null,
+    "repo": "suat-llm/ClueProbe-Results",
     "files": {
       "closed-ladder-induce/metrics.csv": "bd2b0c5f18d8dd1794627284605b76ab4938311149f3beabcc3d1b78862fc2f2",
       "closed-ladder-induce/metrics.json": "7a74a1da20183a139ff8652bd7e2a2bd6fdfaea87b62fd5ed6f5d1c17c78d91d",
