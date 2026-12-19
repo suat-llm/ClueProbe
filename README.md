@@ -56,6 +56,12 @@ python scripts/download.py all
 
 Select `labels`, `adapters` or `results` instead of `all` for a single download. The script skips verified files and stops if existing content differs. It does not download licensed videos or base checkpoints.
 
+If adapter downloads stall with the default Xet transfer, retry over HTTP in Bash. The settings below apply only to this command.
+
+```bash
+HF_HUB_DISABLE_XET=1 HF_HUB_DOWNLOAD_TIMEOUT=45 python scripts/download.py adapters
+```
+
 Download only the checkpoints needed for your experiment. MAIN and Thinking verify the snapshot directory and commit. Keep the Hugging Face cache layout for those models.
 
 ```bash
